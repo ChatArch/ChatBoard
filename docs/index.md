@@ -1,5 +1,10 @@
 # ChatBoard 文档
 
+## ChatEnv 类型别名
+
+使用 `chatenv status -t board` 或 `chatenv cat -t board` 选择配置。`board` 与原别名 `chatboard / chatbd` 共用既有 `Chatboard` profile 目录，不创建第二套配置，也不改变可执行命令名。
+
+
 这里收纳 `ChatBoard` 的长期维护文档。
 
 ## 主题

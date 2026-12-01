@@ -19,6 +19,10 @@
 
 ChatBoard: ChatArch kanban board tooling package
 
+## ChatEnv type alias
+
+Use `chatenv status -t board` or `chatenv cat -t board` to select configuration. `board` and the existing `chatboard / chatbd` aliases share the original `Chatboard` profile namespace. No second configuration store or executable command is created.
+
 ## Quick Start
 
 ```bash

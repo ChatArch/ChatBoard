@@ -19,7 +19,7 @@ class ChatboardConfig(BaseEnvConfig):
     """ChatBoard ChatEnv configuration."""
 
     _title = "ChatBoard Configuration"
-    _aliases = ["chatboard", "chatbd"]
+    _aliases = ["chatboard", "chatbd", "board"]
     _storage_dir = "Chatboard"
 
     @classmethod
