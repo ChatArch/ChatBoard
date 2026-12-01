@@ -19,6 +19,10 @@
 
 ChatBoard: ChatArch kanban board tooling package
 
+## ChatEnv 类型别名
+
+使用 `chatenv status -t board` 或 `chatenv cat -t board` 选择配置。`board` 与原别名 `chatboard / chatbd` 共用既有 `Chatboard` profile 目录，不创建第二套配置，也不改变可执行命令名。
+
 ## 快速开始
 
 ```bash

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 - 2026-12-01
+
+- 新增 ChatEnv 类型别名 `board`，保留 `chatboard`、`chatbd`，共用原 `Chatboard` profile 目录。
+- 不改变可执行命令、Web/API、登录态或 runtime 路径；补充真实 ChatEnv 调度与 profile 隔离回归。
+
 ## Unreleased
 
 ## 0.2.0 - 2026-09-11
